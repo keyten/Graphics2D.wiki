@@ -75,10 +75,10 @@ G2D делится на Core (основные возможности и фун�
 * shape.toDataURL -- растеризует объект, возвращая изображение в data:url.
 * shape.rasterize -- растеризует объект, возвращая Core.Image.
 * shape.animate -- анимирует свойства объекта.
-* shape.draw -- внутренняя функция, рисует фигуру.
-* shape.processPath -- внутренняя функция, назначается в потомках класса для объектов, определяемых лишь своим путём.
-* shape.update -- внутренняя функция, перерисовывает фигуру / контекст.
-* shape.prop -- внутренняя функция, изменяет / возвращает свойство объекта.
+* **shape.draw** -- внутренняя функция, рисует фигуру.
+* **shape.processPath** -- внутренняя функция, назначается в потомках класса для объектов, определяемых лишь своим путём.
+* **shape.update** -- внутренняя функция, перерисовывает фигуру / контекст.
+* **shape.prop** -- внутренняя функция, изменяет / возвращает свойство объекта.
 
 ### Rect
 * rect.x
@@ -130,11 +130,180 @@ G2D делится на Core (основные возможности и фун�
 ### Text
 * text.text
 * text.x
-Продолжение следует :)
+* text.y
+* text.lineSpace
+* text.breaklines
+* text.font
+* text.family
+* text.size
+* text.bold
+* text.italic
+* text.align
+* text.baseline
+* text.underline
+* text.width
 
 ### Gradient
+* gradient.color
+* gradient.colorMix
+* gradient.colors
+* gradient.reverse
+* gradient.from
+* gradient.to
+* gradient.clone
+* gradient.update
+* gradient.toCanvasStyle
+**Только для радиальных градиентов**
+* gradient.radius
+* gradient.startRadius
+* gradient.center
+* gradient.highlight
 
 ### Pattern
+* pattern.repeat
+* pattern.toCanvasStyle
+* pattern.update
 
 ## [g2d (more)](More)
-...
+### Ellipse
+* ellipse.cx
+* ellipse.cy
+* ellipse.rx
+* ellipse.ry
+* ellipse.kappa
+
+### Polygon
+* polygon.cx
+* polygon.cy
+* polygon.radius
+* polygon.sides
+
+### RoundRect
+* rect.rx
+* rect.ry
+
+### Star
+* star.cx
+* star.cy
+* star.radius1
+* star.radius2
+* star.points
+* star.distortion
+
+### Video
+* video.play
+* video.stop
+
+### BlendModes
+* shape.composite
+* Graphics2D.composites
+
+### Filters
+* shape.filter
+* Graphics2D.filters
+
+### Colors
+
+### CatmullRom
+
+### Bezier
+
+### FullScreen
+
+### PathUtils
+
+### CurveUtils
+
+### CurveGradients
+
+### TypographyLetters
+* text.letterSpace
+* text.letterStyle
+* text.letter
+
+### TypographyPath
+* text.alongPath
+
+### TypographyOrientation
+* text.orientation
+
+### AnimationCurves
+* curve.animate
+* path.animate
+
+### AnimationGradients
+* gradient.animate
+
+### EventsMouse
+### EventsKeyboard
+### Sprite
+### ImageAnim
+
+### Layers
+* Graphics2D.app
+* app.layer
+* app.width
+* app.height
+* app.on
+* app.off
+* app.fire
+* app.listener
+* app.listenerSpecial
+* layer.rect, layer.circle, ...
+* layer.z
+* layer.hide
+* layer.show
+* layer.isVisible
+* layer.opacity
+* layer.toDataURL
+
+### Groups
+* ctx.group
+* group.append
+* group.prepend
+* group.find
+* group.z
+* group.x
+* group.y
+* group.rotate
+* group.scale
+* group.skew
+* group.transform
+* group.opacity
+
+* group.push, indexOf, sort... - все функции массивов. Если прототип Array расширен (например, подключена Prototype, Mootools или SugarJS), добавленные функции также добавятся в функции группы (но не будут перекрывать существующих).
+
+### Particles
+* ctx.particleSystem
+
+### SVG
+* ctx.importSVG
+* ctx.exportSVG
+
+### Mobile
+
+### Layouts
+
+### Shadows
+* shape.shadows
+* shape.addShadow
+* shape.changeShadow
+* shape.removeShadow
+
+### Gradients
+(dithering, types)
+
+### LazyRendering
+* ctx.lazy
+
+### Projective
+
+### Camera2D
+* ctx.camera
+* ctx.activateCamera - активирует изображение с камеры на весь canvas (указывается zIndex, по умолчанию 'top').
+* ctx.deactivateCamera - деактивирует включённую камеру.
+* camera.x
+* camera.y
+* camera.distance
+* camera.rotation
+* camera.animate

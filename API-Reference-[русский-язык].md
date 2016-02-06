@@ -179,8 +179,7 @@ G2D делится на Core (основные возможности и фун�
 * polygon.sides
 
 ### RoundRect
-* rect.rx
-* rect.ry
+* rect.corner
 
 ### Star
 * star.cx
@@ -209,6 +208,7 @@ G2D делится на Core (основные возможности и фун�
 ### Bezier
 
 ### FullScreen
+* context.fullscreen
 
 ### PathUtils
 
